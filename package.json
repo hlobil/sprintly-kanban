@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "optionalDependencies": {
-    "fsevents": "0.3.8"
+    "fsevents": "2.0.0"
   },
   "devDependencies": {
     "@sprintly/react-mentions": "^0.1.10",
