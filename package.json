@@ -48,7 +48,7 @@
     "oblique-strategies": "^1.0.1",
     "phantomjs": "^1.9.18",
     "phantomjs-function-bind-polyfill": "^1.0.0",
-    "react": "^0.13.3",
+    "react": "^19.1.1",
     "react-bootstrap": "^0.23.7",
     "react-dnd": "^1.1.3",
     "react-localstorage": "^0.2.4",
